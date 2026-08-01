@@ -137,4 +137,4 @@ The spread is normalized using a 30-day rolling mean and standard deviation, pro
 ---
 
 ## Author
-Ali Taghipourfard | MS Data Science, Ball State University
+Ali Taghipourfard | MS Data Science, Ball State University | ataghipourfard2@gmail.com
