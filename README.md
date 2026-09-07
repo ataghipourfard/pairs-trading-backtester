@@ -1,5 +1,7 @@
 # Pairs Trading Backtester
 
+[![tests](https://github.com/ataghipourfard/pairs-trading-backtester/actions/workflows/tests.yml/badge.svg)](https://github.com/ataghipourfard/pairs-trading-backtester/actions/workflows/tests.yml)
+
 A statistical arbitrage backtesting engine implementing the classic pairs trading strategy using cointegration analysis (Engle-Granger test). Tests all combinations in a 16-stock universe, selects cointegrated pairs on a training window, and backtests z-score mean-reversion signals on a held-out test period.
 
 ---
